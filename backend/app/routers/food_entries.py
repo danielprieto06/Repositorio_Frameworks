@@ -1,4 +1,3 @@
-
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from sqlalchemy import func
@@ -15,15 +14,47 @@ router = APIRouter(
 )
 
 
-# Consultar los registros de alimentación del usuario
+# Busca una comida del usuario; si no existe o es de otro, 404 (no se revela que existe)
+def _comida_del_usuario(db: Session, comida_id: int, usuario_id: int) -> models.FoodEntry:
+    comida = db.query(models.FoodEntry).filter(
+        models.FoodEntry.id == comida_id,
+        models.FoodEntry.user_id == usuario_id
+    ).first()
+
+    if not comida:
+        raise HTTPException(
+            status_code=404,
+            detail="Comida no encontrada"
+        )
+
+    return comida
+
+
+# Busca un alimento del catálogo (hace falta para calcular las calorías de la comida)
+def _alimento(db: Session, alimento_id: int) -> models.Food:
+    alimento = db.query(models.Food).filter(
+        models.Food.id == alimento_id
+    ).first()
+
+    if not alimento:
+        raise HTTPException(
+            status_code=404,
+            detail="Alimento no encontrado"
+        )
+
+    return alimento
+
+
+# Consultar los registros de alimentación del usuario (los más recientes primero).
+# Hasta 1000 por defecto: con 100 se cortaba el total que la app enseña en el perfil
 @router.get("/", response_model=list[schemas.FoodEntryResponse])
 def listar_comidas(
     skip: int = Query(0, ge=0),
-    limit: int = Query(100, ge=1, le=100),
+    limit: int = Query(1000, ge=1, le=5000),
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    comidas = (
+    return (
         db.query(models.FoodEntry)
         .filter(models.FoodEntry.user_id == int(usuario_actual))
         .order_by(models.FoodEntry.consumed_at.desc())
@@ -31,8 +62,6 @@ def listar_comidas(
         .limit(limit)
         .all()
     )
-
-    return comidas
 
 
 # Consultar el resumen diario de calorías
@@ -69,18 +98,7 @@ def consultar_comida(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    comida = db.query(models.FoodEntry).filter(
-        models.FoodEntry.id == comida_id,
-        models.FoodEntry.user_id == int(usuario_actual)
-    ).first()
-
-    if not comida:
-        raise HTTPException(
-            status_code=404,
-            detail="Comida no encontrada"
-        )
-
-    return comida
+    return _comida_del_usuario(db, comida_id, int(usuario_actual))
 
 
 # Registrar una comida
@@ -94,16 +112,9 @@ def registrar_comida(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    alimento = db.query(models.Food).filter(
-        models.Food.id == datos.food_id
-    ).first()
+    alimento = _alimento(db, datos.food_id)
 
-    if not alimento:
-        raise HTTPException(
-            status_code=404,
-            detail="Alimento no encontrado"
-        )
-
+    # Las calorías del catálogo son por cada 100 g
     calorias = alimento.calories * datos.quantity_g / 100
 
     nueva_comida = models.FoodEntry(
@@ -139,32 +150,12 @@ def modificar_comida(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    comida = db.query(models.FoodEntry).filter(
-        models.FoodEntry.id == comida_id,
-        models.FoodEntry.user_id == int(usuario_actual)
-    ).first()
-
-    if not comida:
-        raise HTTPException(
-            status_code=404,
-            detail="Comida no encontrada"
-        )
-
-    alimento = db.query(models.Food).filter(
-        models.Food.id == datos.food_id
-    ).first()
-
-    if not alimento:
-        raise HTTPException(
-            status_code=404,
-            detail="Alimento no encontrado"
-        )
+    comida = _comida_del_usuario(db, comida_id, int(usuario_actual))
+    alimento = _alimento(db, datos.food_id)
 
     comida.food_id = datos.food_id
     comida.quantity_g = datos.quantity_g
-    comida.calories_total = (
-        alimento.calories * datos.quantity_g / 100
-    )
+    comida.calories_total = alimento.calories * datos.quantity_g / 100
 
     try:
         db.commit()
@@ -190,16 +181,7 @@ def eliminar_comida(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    comida = db.query(models.FoodEntry).filter(
-        models.FoodEntry.id == comida_id,
-        models.FoodEntry.user_id == int(usuario_actual)
-    ).first()
-
-    if not comida:
-        raise HTTPException(
-            status_code=404,
-            detail="Comida no encontrada"
-        )
+    comida = _comida_del_usuario(db, comida_id, int(usuario_actual))
 
     try:
         db.delete(comida)

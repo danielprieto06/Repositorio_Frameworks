@@ -1,4 +1,3 @@
-
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import IntegrityError
@@ -13,36 +12,11 @@ router = APIRouter(
 )
 
 
-# Consultar los entrenamientos del usuario autenticado
-@router.get("/", response_model=list[schemas.WorkoutResponse])
-def listar_entrenamientos(
-    skip: int = Query(0, ge=0),
-    limit: int = Query(100, ge=1, le=100),
-    db: Session = Depends(get_db),
-    usuario_actual: str = Depends(get_current_user)
-):
-    entrenamientos = (
-        db.query(models.Workout)
-        .filter(models.Workout.user_id == int(usuario_actual))
-        .order_by(models.Workout.id.desc())
-        .offset(skip)
-        .limit(limit)
-        .all()
-    )
-
-    return entrenamientos
-
-
-# Consultar un entrenamiento por su ID
-@router.get("/{entrenamiento_id}", response_model=schemas.WorkoutResponse)
-def consultar_entrenamiento(
-    entrenamiento_id: int,
-    db: Session = Depends(get_db),
-    usuario_actual: str = Depends(get_current_user)
-):
+# Busca un entrenamiento del usuario; si no existe o es de otro, 404 (no se revela que existe)
+def _entrenamiento_del_usuario(db: Session, entrenamiento_id: int, usuario_id: int) -> models.Workout:
     entrenamiento = db.query(models.Workout).filter(
         models.Workout.id == entrenamiento_id,
-        models.Workout.user_id == int(usuario_actual)
+        models.Workout.user_id == usuario_id
     ).first()
 
     if not entrenamiento:
@@ -52,6 +26,34 @@ def consultar_entrenamiento(
         )
 
     return entrenamiento
+
+
+# Consultar los entrenamientos del usuario autenticado
+@router.get("/", response_model=list[schemas.WorkoutResponse])
+def listar_entrenamientos(
+    skip: int = Query(0, ge=0),
+    limit: int = Query(100, ge=1, le=100),
+    db: Session = Depends(get_db),
+    usuario_actual: str = Depends(get_current_user)
+):
+    return (
+        db.query(models.Workout)
+        .filter(models.Workout.user_id == int(usuario_actual))
+        .order_by(models.Workout.id.desc())
+        .offset(skip)
+        .limit(limit)
+        .all()
+    )
+
+
+# Consultar un entrenamiento por su ID
+@router.get("/{entrenamiento_id}", response_model=schemas.WorkoutResponse)
+def consultar_entrenamiento(
+    entrenamiento_id: int,
+    db: Session = Depends(get_db),
+    usuario_actual: str = Depends(get_current_user)
+):
+    return _entrenamiento_del_usuario(db, entrenamiento_id, int(usuario_actual))
 
 
 # Crear un entrenamiento
@@ -68,6 +70,7 @@ def crear_entrenamiento(
     nuevo_entrenamiento = models.Workout(
         title=datos.title,
         description=datos.description,
+        duration_minutes=datos.duration_minutes,
         user_id=int(usuario_actual)
     )
 
@@ -97,19 +100,11 @@ def modificar_entrenamiento(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    entrenamiento = db.query(models.Workout).filter(
-        models.Workout.id == entrenamiento_id,
-        models.Workout.user_id == int(usuario_actual)
-    ).first()
-
-    if not entrenamiento:
-        raise HTTPException(
-            status_code=404,
-            detail="Entrenamiento no encontrado"
-        )
+    entrenamiento = _entrenamiento_del_usuario(db, entrenamiento_id, int(usuario_actual))
 
     entrenamiento.title = datos.title
     entrenamiento.description = datos.description
+    entrenamiento.duration_minutes = datos.duration_minutes
 
     try:
         db.commit()
@@ -135,16 +130,7 @@ def eliminar_entrenamiento(
     db: Session = Depends(get_db),
     usuario_actual: str = Depends(get_current_user)
 ):
-    entrenamiento = db.query(models.Workout).filter(
-        models.Workout.id == entrenamiento_id,
-        models.Workout.user_id == int(usuario_actual)
-    ).first()
-
-    if not entrenamiento:
-        raise HTTPException(
-            status_code=404,
-            detail="Entrenamiento no encontrado"
-        )
+    entrenamiento = _entrenamiento_del_usuario(db, entrenamiento_id, int(usuario_actual))
 
     try:
         db.delete(entrenamiento)

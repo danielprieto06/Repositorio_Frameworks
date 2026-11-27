@@ -1,0 +1,868 @@
+[
+  {
+    "id": "Barbell_Bench_Press_-_Medium_Grip",
+    "nombre": "Press de banca",
+    "grupo": "pecho",
+    "descripcion": "Empuje de barra tumbado en banco plano",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate en el banco plano con los ojos bajo la barra y los pies bien apoyados en el suelo.",
+      "Agarra la barra algo más abierta que los hombros, sácala del soporte y sujétala con los brazos estirados sobre el pecho.",
+      "Coge aire y baja la barra despacio hasta rozar la mitad del pecho, con los codos a unos 45 grados del cuerpo.",
+      "Suelta el aire mientras empujas la barra hacia arriba con el pecho hasta estirar los brazos.",
+      "Al terminar las repeticiones, deja la barra en el soporte con cuidado."
+    ]
+  },
+  {
+    "id": "Incline_Dumbbell_Press",
+    "nombre": "Press inclinado con mancuernas",
+    "grupo": "pecho",
+    "descripcion": "Empuje de mancuernas en banco inclinado a 30-45 grados",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en un banco inclinado a 30-45 grados con una mancuerna apoyada en cada muslo.",
+      "Ayúdate de los muslos para subir las mancuernas a la altura de los hombros, con las palmas mirando hacia delante.",
+      "Suelta el aire y empuja las mancuernas hacia arriba hasta estirar los brazos sobre el pecho.",
+      "Baja despacio hasta los lados del pecho: la bajada debe durar el doble que la subida.",
+      "Al acabar, devuelve las mancuernas a los muslos antes de dejarlas en el suelo."
+    ]
+  },
+  {
+    "id": "Dumbbell_Flyes",
+    "nombre": "Aperturas con mancuernas",
+    "grupo": "pecho",
+    "descripcion": "Abrir y cerrar los brazos tumbado, con los codos algo flexionados",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate en un banco plano con una mancuerna en cada mano y los brazos estirados sobre el pecho, palmas enfrentadas.",
+      "Dobla un poco los codos y mantenlos así durante todo el ejercicio.",
+      "Coge aire y abre los brazos hacia los lados en un arco amplio hasta notar el estiramiento del pecho.",
+      "Suelta el aire y cierra los brazos por el mismo arco, apretando el pecho arriba un segundo."
+    ]
+  },
+  {
+    "id": "Dips_-_Chest_Version",
+    "nombre": "Fondos en paralelas",
+    "grupo": "pecho",
+    "descripcion": "Bajar y subir el cuerpo entre dos barras inclinando el tronco",
+    "material": "paralelas",
+    "nivel": "intermedio",
+    "pasos": [
+      "Sujétate en las barras paralelas con los brazos estirados y el cuerpo en el aire.",
+      "Inclina el tronco hacia delante unos 30 grados y abre un poco los codos.",
+      "Coge aire y baja despacio hasta notar un ligero estiramiento en el pecho.",
+      "Suelta el aire y empuja con el pecho hasta volver a estirar los brazos."
+    ]
+  },
+  {
+    "id": "Pushups",
+    "nombre": "Flexiones",
+    "grupo": "pecho",
+    "descripcion": "Bajar y subir el cuerpo desde el suelo con las manos apoyadas",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Apoya las manos en el suelo algo más abiertas que los hombros y estira las piernas hacia atrás.",
+      "Mantén el cuerpo recto desde la cabeza hasta los talones, con el abdomen apretado.",
+      "Coge aire y baja doblando los codos hasta que el pecho casi toque el suelo.",
+      "Suelta el aire y empuja el suelo hasta estirar los brazos de nuevo.",
+      "Si cuesta mucho, empieza apoyando las rodillas."
+    ]
+  },
+  {
+    "id": "Dumbbell_Bench_Press",
+    "nombre": "Press de banca con mancuernas",
+    "grupo": "pecho",
+    "descripcion": "Empuje de mancuernas tumbado en banco plano",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate en un banco plano con una mancuerna en cada mano a los lados del pecho.",
+      "Gira las muñecas para que las palmas miren hacia los pies; codos y antebrazos forman un ángulo recto.",
+      "Suelta el aire y empuja las mancuernas hacia arriba hasta estirar los brazos.",
+      "Aprieta el pecho un segundo arriba y baja despacio a la posición inicial."
+    ]
+  },
+  {
+    "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "nombre": "Press inclinado con barra",
+    "grupo": "pecho",
+    "descripcion": "Empuje de barra en banco inclinado, para la parte alta del pecho",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate en un banco inclinado y agarra la barra algo más abierta que los hombros.",
+      "Saca la barra del soporte y sujétala con los brazos estirados sobre el pecho.",
+      "Coge aire y bájala despacio hasta la parte alta del pecho.",
+      "Suelta el aire y empújala hasta estirar los brazos.",
+      "Al terminar, deja la barra en el soporte."
+    ]
+  },
+  {
+    "id": "Cable_Crossover",
+    "nombre": "Cruce de poleas",
+    "grupo": "pecho",
+    "descripcion": "Juntar los agarres de dos poleas altas por delante del cuerpo",
+    "material": "polea",
+    "nivel": "principiante",
+    "pasos": [
+      "Coloca las dos poleas arriba, elige el peso y coge un agarre con cada mano.",
+      "Da un paso al frente e inclina un poco el tronco hacia delante.",
+      "Con los codos algo doblados, abre los brazos en arco hasta notar el estiramiento del pecho mientras coges aire.",
+      "Suelta el aire y junta los agarres delante del pecho por el mismo arco; aguanta un segundo."
+    ]
+  },
+  {
+    "id": "Butterfly",
+    "nombre": "Contractora de pecho (máquina)",
+    "grupo": "pecho",
+    "descripcion": "Juntar los brazos en la máquina de aperturas sentado",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate con la espalda pegada al respaldo y ajusta el asiento para que los brazos queden paralelos al suelo.",
+      "Agarra los mangos o apoya los antebrazos en las almohadillas.",
+      "Suelta el aire y junta los brazos delante del pecho, apretándolo un segundo.",
+      "Coge aire y vuelve despacio hasta notar el pecho estirado."
+    ]
+  },
+  {
+    "id": "Decline_Barbell_Bench_Press",
+    "nombre": "Press declinado con barra",
+    "grupo": "pecho",
+    "descripcion": "Empuje de barra en banco declinado, para la parte baja del pecho",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Sujeta las piernas en el extremo del banco declinado y túmbate despacio.",
+      "Agarra la barra algo más abierta que los hombros y sácala con los brazos estirados.",
+      "Coge aire y bájala despacio hasta la parte baja del pecho.",
+      "Suelta el aire y empújala hasta estirar los brazos.",
+      "Deja la barra en el soporte antes de incorporarte."
+    ]
+  },
+  {
+    "id": "Pullups",
+    "nombre": "Dominadas",
+    "grupo": "espalda",
+    "descripcion": "Subir el cuerpo hasta pasar la barbilla por encima de la barra",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Agarra la barra con las palmas hacia delante, algo más abiertas que los hombros, y cuélgate con los brazos estirados.",
+      "Saca pecho y lleva los hombros hacia atrás y abajo.",
+      "Suelta el aire y sube tirando con la espalda hasta que la barbilla pase la barra.",
+      "Coge aire y baja despacio hasta estirar los brazos del todo."
+    ]
+  },
+  {
+    "id": "Barbell_Deadlift",
+    "nombre": "Peso muerto",
+    "grupo": "espalda",
+    "descripcion": "Levantar la barra desde el suelo con la espalda recta",
+    "material": "barra",
+    "nivel": "intermedio",
+    "pasos": [
+      "Ponte de pie con la barra sobre la mitad del pie y los pies a la anchura de la cadera.",
+      "Dobla rodillas y cadera y agarra la barra a la anchura de los hombros, con la espalda recta.",
+      "Suelta el aire y levanta la barra empujando con las piernas mientras subes el tronco, con la barra pegada al cuerpo.",
+      "Arriba, saca pecho y junta los omóplatos.",
+      "Baja la barra al suelo doblando cadera y rodillas, sin redondear la espalda."
+    ]
+  },
+  {
+    "id": "Bent_Over_Barbell_Row",
+    "nombre": "Remo con barra",
+    "grupo": "espalda",
+    "descripcion": "Tirar de la barra hacia el abdomen con el tronco inclinado",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Sujeta la barra con las palmas hacia abajo y dobla un poco las rodillas.",
+      "Inclina el tronco hacia delante con la espalda recta hasta que quede casi paralelo al suelo.",
+      "Suelta el aire y tira de la barra hacia el abdomen, con los codos pegados al cuerpo.",
+      "Aprieta la espalda un instante y baja la barra despacio mientras coges aire."
+    ]
+  },
+  {
+    "id": "Wide-Grip_Lat_Pulldown",
+    "nombre": "Jalón al pecho",
+    "grupo": "espalda",
+    "descripcion": "Tirar de la barra de la polea hasta la parte alta del pecho",
+    "material": "polea",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en la máquina y ajusta la almohadilla para que sujete los muslos.",
+      "Agarra la barra con las manos más abiertas que los hombros y las palmas hacia delante.",
+      "Inclina el tronco un poco hacia atrás y saca pecho.",
+      "Suelta el aire y baja la barra hasta la parte alta del pecho juntando los omóplatos.",
+      "Coge aire y sube la barra despacio hasta estirar los brazos."
+    ]
+  },
+  {
+    "id": "One-Arm_Dumbbell_Row",
+    "nombre": "Remo con mancuerna a una mano",
+    "grupo": "espalda",
+    "descripcion": "Tirar de una mancuerna hacia la cadera con una mano apoyada en el banco",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Apoya la rodilla y la mano derechas en un banco plano, con el tronco paralelo al suelo.",
+      "Coge la mancuerna con la mano izquierda y deja el brazo colgando, con la espalda recta.",
+      "Suelta el aire y sube la mancuerna hacia la cadera, con el codo pegado al cuerpo.",
+      "Coge aire y bájala despacio.",
+      "Termina las repeticiones y cambia de lado."
+    ]
+  },
+  {
+    "id": "Seated_Cable_Rows",
+    "nombre": "Remo sentado en polea",
+    "grupo": "espalda",
+    "descripcion": "Tirar del agarre de la polea baja hacia el abdomen, sentado",
+    "material": "polea",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en la máquina con los pies en los apoyos y las rodillas un poco dobladas.",
+      "Agarra el triángulo con las palmas enfrentadas y ponte con el tronco recto a 90 grados de las piernas.",
+      "Suelta el aire y tira del agarre hasta tocar el abdomen, con los codos pegados al cuerpo.",
+      "Junta los omóplatos un segundo y vuelve despacio estirando los brazos."
+    ]
+  },
+  {
+    "id": "Chin-Up",
+    "nombre": "Dominadas supinas",
+    "grupo": "espalda",
+    "descripcion": "Dominada con las palmas hacia ti, que trabaja también el bíceps",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Agarra la barra con las palmas mirándote y las manos algo más juntas que los hombros.",
+      "Cuélgate con los brazos estirados y el tronco recto.",
+      "Suelta el aire y sube hasta que la cabeza llegue a la altura de la barra, con los codos cerca del cuerpo.",
+      "Coge aire y baja despacio hasta estirar los brazos."
+    ]
+  },
+  {
+    "id": "T-Bar_Row_with_Handle",
+    "nombre": "Remo en T",
+    "grupo": "espalda",
+    "descripcion": "Remo con una barra fija por un extremo y un agarre en V",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Fija un extremo de la barra en una esquina o en un soporte y carga peso en el otro extremo.",
+      "Colócate encima de la barra, pon el agarre en V junto a los discos y levántate con las piernas.",
+      "Separa los pies, echa la cadera atrás y saca pecho, con los brazos estirados.",
+      "Tira del peso hacia la parte alta del abdomen juntando los omóplatos, sin dar tirones.",
+      "Haz una pausa breve y baja despacio."
+    ]
+  },
+  {
+    "id": "Dumbbell_Shrug",
+    "nombre": "Encogimientos con mancuernas",
+    "grupo": "espalda",
+    "descripcion": "Subir los hombros hacia las orejas con una mancuerna en cada mano",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano, los brazos estirados a los lados.",
+      "Suelta el aire y sube los hombros todo lo que puedas, sin doblar los codos.",
+      "Aguanta un segundo arriba.",
+      "Baja los hombros despacio a la posición inicial."
+    ]
+  },
+  {
+    "id": "Inverted_Row",
+    "nombre": "Remo invertido",
+    "grupo": "espalda",
+    "descripcion": "Tirar del cuerpo hacia una barra baja, colgado debajo de ella",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Coloca una barra a la altura de la cintura en un soporte o en la máquina Smith.",
+      "Agárrala algo más abierta que los hombros y cuélgate debajo, con el cuerpo recto y los talones en el suelo.",
+      "Dobla los codos y lleva el pecho hacia la barra juntando los omóplatos.",
+      "Haz una pausa arriba y baja despacio hasta estirar los brazos."
+    ]
+  },
+  {
+    "id": "Hyperextensions_Back_Extensions",
+    "nombre": "Hiperextensiones",
+    "grupo": "espalda",
+    "descripcion": "Subir el tronco en el banco de lumbares, para la zona baja de la espalda",
+    "material": "banco de lumbares",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca abajo en el banco de hiperextensiones con los tobillos sujetos bajo los rodillos.",
+      "Ajusta el apoyo para que la cadera quede libre y puedas doblarte por la cintura.",
+      "Cruza los brazos sobre el pecho y baja el tronco despacio con la espalda recta mientras coges aire.",
+      "Sube hasta que el cuerpo forme una línea recta, sin arquear la espalda de más ni dar impulso."
+    ]
+  },
+  {
+    "id": "Barbell_Squat",
+    "nombre": "Sentadilla",
+    "grupo": "pierna",
+    "descripcion": "Flexión de rodillas y cadera con barra sobre la espalda",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Coloca la barra en el soporte a la altura de los hombros y apóyala en la parte alta de la espalda.",
+      "Sácala del soporte y separa los pies a la anchura de los hombros, con las puntas algo abiertas.",
+      "Coge aire y baja doblando rodillas y cadera, como si te sentaras, con la espalda recta.",
+      "Baja hasta que los muslos queden paralelos al suelo, sin que los talones se levanten.",
+      "Suelta el aire y sube empujando el suelo con todo el pie."
+    ]
+  },
+  {
+    "id": "Dumbbell_Lunges",
+    "nombre": "Zancadas",
+    "grupo": "pierna",
+    "descripcion": "Paso largo hacia delante bajando la rodilla trasera",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano y los brazos a los lados.",
+      "Da un paso largo hacia delante con una pierna.",
+      "Coge aire y baja hasta que la rodilla de atrás casi toque el suelo, con el tronco recto.",
+      "Suelta el aire y empuja con el talón de delante para volver a la posición inicial.",
+      "Alterna las piernas o haz todas las repeticiones con una y luego con la otra."
+    ]
+  },
+  {
+    "id": "Leg_Press",
+    "nombre": "Prensa de piernas",
+    "grupo": "pierna",
+    "descripcion": "Empujar la plataforma de la máquina con los pies",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en la prensa con la espalda pegada al respaldo y los pies en la plataforma a la anchura de los hombros.",
+      "Empuja la plataforma y quita los seguros, sin bloquear las rodillas.",
+      "Coge aire y baja despacio hasta que las rodillas formen un ángulo de unos 90 grados.",
+      "Suelta el aire y empuja con los talones hasta casi estirar las piernas.",
+      "Al acabar, vuelve a poner los seguros."
+    ]
+  },
+  {
+    "id": "Standing_Calf_Raises",
+    "nombre": "Elevación de gemelos",
+    "grupo": "pierna",
+    "descripcion": "Subir y bajar los talones de pie, despacio",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Colócate en la máquina con los hombros bajo las almohadillas y las puntas de los pies en el escalón.",
+      "Deja los talones colgando y las rodillas casi estiradas.",
+      "Suelta el aire y sube los talones todo lo que puedas, poniéndote de puntillas.",
+      "Aguanta un segundo arriba y baja despacio hasta notar el estiramiento del gemelo."
+    ]
+  },
+  {
+    "id": "Goblet_Squat",
+    "nombre": "Sentadilla goblet",
+    "grupo": "pierna",
+    "descripcion": "Sentadilla sujetando una pesa delante del pecho",
+    "material": "pesa rusa",
+    "nivel": "principiante",
+    "pasos": [
+      "Sujeta una pesa rusa o una mancuerna con las dos manos delante del pecho.",
+      "Separa los pies algo más que los hombros, con las puntas un poco hacia fuera.",
+      "Baja como si te sentaras, metiendo los codos entre las rodillas y con el pecho alto.",
+      "Sube empujando con los talones hasta quedar de pie."
+    ]
+  },
+  {
+    "id": "Romanian_Deadlift",
+    "nombre": "Peso muerto rumano",
+    "grupo": "pierna",
+    "descripcion": "Bajar la barra con las piernas casi estiradas, para los isquiotibiales",
+    "material": "barra",
+    "nivel": "intermedio",
+    "pasos": [
+      "Ponte de pie con la barra en las manos a la altura de la cadera y las rodillas un poco dobladas.",
+      "Echa la cadera hacia atrás y baja la barra pegada a las piernas con la espalda recta.",
+      "Baja hasta notar el estiramiento en la parte de atrás del muslo, más o menos a media espinilla.",
+      "Sube llevando la cadera hacia delante y aprieta los glúteos arriba."
+    ]
+  },
+  {
+    "id": "Leg_Extensions",
+    "nombre": "Extensión de cuádriceps",
+    "grupo": "pierna",
+    "descripcion": "Estirar las rodillas sentado en la máquina de extensiones",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en la máquina con la espalda apoyada y los tobillos detrás del rodillo.",
+      "Agarra los mangos laterales para no moverte del asiento.",
+      "Suelta el aire y estira las piernas hasta casi bloquear las rodillas.",
+      "Aguanta un segundo y baja despacio mientras coges aire."
+    ]
+  },
+  {
+    "id": "Lying_Leg_Curls",
+    "nombre": "Curl femoral tumbado",
+    "grupo": "pierna",
+    "descripcion": "Doblar las rodillas tumbado boca abajo en la máquina",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca abajo en la máquina con el rodillo justo por encima de los talones.",
+      "Agarra los mangos y deja las piernas estiradas.",
+      "Suelta el aire y dobla las rodillas llevando los talones hacia los glúteos.",
+      "Aguanta un segundo y baja despacio sin dejar caer el peso."
+    ]
+  },
+  {
+    "id": "Barbell_Hip_Thrust",
+    "nombre": "Hip thrust",
+    "grupo": "pierna",
+    "descripcion": "Subir la cadera con la espalda apoyada en un banco, para los glúteos",
+    "material": "barra",
+    "nivel": "intermedio",
+    "pasos": [
+      "Siéntate en el suelo con la parte alta de la espalda apoyada en un banco y la barra sobre la cadera (con una almohadilla).",
+      "Dobla las rodillas con los pies apoyados en el suelo a la anchura de la cadera.",
+      "Empuja con los talones y sube la cadera hasta que el cuerpo quede recto de hombros a rodillas.",
+      "Aprieta los glúteos arriba un segundo y baja despacio."
+    ]
+  },
+  {
+    "id": "Bodyweight_Squat",
+    "nombre": "Sentadilla sin peso",
+    "grupo": "pierna",
+    "descripcion": "Sentadilla con el peso del cuerpo, ideal para empezar o entrenar en casa",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con los pies a la anchura de los hombros y los brazos estirados al frente.",
+      "Baja doblando rodillas y cadera, con la espalda recta y el pecho alto.",
+      "Baja hasta que los muslos queden paralelos al suelo.",
+      "Sube empujando con los talones hasta quedar de pie."
+    ]
+  },
+  {
+    "id": "Standing_Military_Press",
+    "nombre": "Press militar",
+    "grupo": "hombro",
+    "descripcion": "Empuje de barra por encima de la cabeza, de pie",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Saca la barra del soporte a la altura de los hombros, con las manos algo más abiertas que ellos.",
+      "Ponte de pie con la barra apoyada en la parte alta del pecho y el abdomen apretado.",
+      "Suelta el aire y empuja la barra por encima de la cabeza hasta estirar los brazos.",
+      "Coge aire y bájala despacio hasta la altura de la barbilla."
+    ]
+  },
+  {
+    "id": "Side_Lateral_Raise",
+    "nombre": "Elevaciones laterales",
+    "grupo": "hombro",
+    "descripcion": "Subir las mancuernas hacia los lados hasta la altura de los hombros",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano a los lados del cuerpo.",
+      "Con los codos un poco doblados, sube los brazos hacia los lados mientras sueltas el aire.",
+      "Para cuando los brazos estén paralelos al suelo y aguanta un segundo.",
+      "Baja despacio mientras coges aire."
+    ]
+  },
+  {
+    "id": "Front_Dumbbell_Raise",
+    "nombre": "Elevaciones frontales",
+    "grupo": "hombro",
+    "descripcion": "Subir las mancuernas por delante hasta la altura de los ojos",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano delante de los muslos.",
+      "Con los brazos casi estirados, sube una mancuerna por delante hasta la altura de los ojos.",
+      "Aguanta un segundo y bájala despacio.",
+      "Repite con el otro brazo, alternando."
+    ]
+  },
+  {
+    "id": "Seated_Bent-Over_Rear_Delt_Raise",
+    "nombre": "Pájaros",
+    "grupo": "hombro",
+    "descripcion": "Con el tronco inclinado, abrir los brazos hacia los lados",
+    "material": "mancuernas",
+    "nivel": "intermedio",
+    "pasos": [
+      "Siéntate en el borde de un banco con una mancuerna en cada mano detrás de los tobillos.",
+      "Inclina el tronco hacia delante con la espalda recta, casi tocando los muslos.",
+      "Con los codos un poco doblados, sube las mancuernas hacia los lados hasta la altura de los hombros.",
+      "Aguanta un segundo y baja despacio."
+    ]
+  },
+  {
+    "id": "Dumbbell_Shoulder_Press",
+    "nombre": "Press de hombros con mancuernas",
+    "grupo": "hombro",
+    "descripcion": "Empuje de mancuernas por encima de la cabeza, sentado",
+    "material": "mancuernas",
+    "nivel": "intermedio",
+    "pasos": [
+      "Siéntate en un banco con respaldo y sube las mancuernas a la altura de los hombros, palmas hacia delante.",
+      "Mantén la espalda pegada al respaldo y los pies en el suelo.",
+      "Suelta el aire y empuja las mancuernas hacia arriba hasta casi juntarlas.",
+      "Coge aire y bájalas despacio a la altura de los hombros."
+    ]
+  },
+  {
+    "id": "Arnold_Dumbbell_Press",
+    "nombre": "Press Arnold",
+    "grupo": "hombro",
+    "descripcion": "Press de hombros girando las muñecas durante la subida",
+    "material": "mancuernas",
+    "nivel": "intermedio",
+    "pasos": [
+      "Siéntate con las mancuernas delante del pecho, a la altura de la barbilla, y las palmas mirándote.",
+      "Mientras empujas hacia arriba, gira las muñecas para que las palmas acaben mirando hacia delante.",
+      "Estira los brazos por encima de la cabeza.",
+      "Baja haciendo el giro al revés hasta la posición inicial."
+    ]
+  },
+  {
+    "id": "Face_Pull",
+    "nombre": "Face pull",
+    "grupo": "hombro",
+    "descripcion": "Tirar de la cuerda de la polea hacia la cara, para la parte trasera del hombro",
+    "material": "polea",
+    "nivel": "intermedio",
+    "pasos": [
+      "Coloca la cuerda en la polea a la altura de la cara y agárrala con las palmas hacia abajo.",
+      "Da un paso atrás hasta estirar los brazos.",
+      "Tira de la cuerda hacia la cara abriendo las manos a los lados, con los codos altos.",
+      "Junta los omóplatos un segundo y vuelve despacio."
+    ]
+  },
+  {
+    "id": "Upright_Barbell_Row",
+    "nombre": "Remo al mentón",
+    "grupo": "hombro",
+    "descripcion": "Subir la barra pegada al cuerpo hasta debajo de la barbilla",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con la barra delante de los muslos, agarrada a la anchura de los hombros con las palmas hacia ti.",
+      "Suelta el aire y sube la barra pegada al cuerpo llevando los codos hacia arriba y hacia fuera.",
+      "Para cuando la barra llegue debajo de la barbilla; los codos quedan más altos que las manos.",
+      "Baja despacio mientras coges aire."
+    ]
+  },
+  {
+    "id": "Reverse_Machine_Flyes",
+    "nombre": "Aperturas inversas en máquina",
+    "grupo": "hombro",
+    "descripcion": "Abrir los brazos hacia atrás en la máquina de aperturas, mirando al respaldo",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate mirando al respaldo y ajusta los mangos para que queden a la altura de los hombros.",
+      "Agarra los mangos con los brazos estirados delante de ti.",
+      "Abre los brazos hacia atrás en arco hasta que queden en línea con el cuerpo.",
+      "Aguanta un segundo y vuelve despacio."
+    ]
+  },
+  {
+    "id": "Machine_Shoulder_Military_Press",
+    "nombre": "Press de hombros en máquina",
+    "grupo": "hombro",
+    "descripcion": "Empujar los mangos de la máquina por encima de la cabeza",
+    "material": "máquina",
+    "nivel": "principiante",
+    "pasos": [
+      "Ajusta el asiento para que los mangos queden a la altura de los hombros.",
+      "Siéntate con la espalda apoyada y agarra los mangos.",
+      "Suelta el aire y empuja hacia arriba hasta casi estirar los brazos.",
+      "Baja despacio sin que el peso llegue a apoyarse."
+    ]
+  },
+  {
+    "id": "Dumbbell_Bicep_Curl",
+    "nombre": "Curl de bíceps",
+    "grupo": "brazo",
+    "descripcion": "Flexión de codos con mancuernas",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano, los brazos estirados y los codos pegados al cuerpo.",
+      "Gira las muñecas para que las palmas miren hacia delante.",
+      "Suelta el aire y sube las mancuernas doblando solo los codos, sin mover los brazos.",
+      "Aprieta el bíceps arriba un segundo y baja despacio."
+    ]
+  },
+  {
+    "id": "Hammer_Curls",
+    "nombre": "Curl martillo",
+    "grupo": "brazo",
+    "descripcion": "Curl con las palmas mirándose, como si se clavara un clavo",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con una mancuerna en cada mano, las palmas mirando al cuerpo.",
+      "Mantén los codos pegados al tronco.",
+      "Sube las mancuernas doblando los codos, sin girar las muñecas.",
+      "Aguanta un segundo arriba y baja despacio."
+    ]
+  },
+  {
+    "id": "Triceps_Pushdown_-_Rope_Attachment",
+    "nombre": "Extensión de tríceps en polea",
+    "grupo": "brazo",
+    "descripcion": "Estirar los codos empujando la cuerda de la polea hacia abajo",
+    "material": "polea",
+    "nivel": "principiante",
+    "pasos": [
+      "Coloca la cuerda en la polea alta y agárrala con las palmas enfrentadas.",
+      "Ponte de pie con el tronco un poco inclinado y los codos pegados al cuerpo.",
+      "Suelta el aire y empuja la cuerda hacia abajo hasta estirar los brazos, separando un poco las manos al final.",
+      "Sube despacio hasta que los antebrazos queden paralelos al suelo, sin mover los codos."
+    ]
+  },
+  {
+    "id": "EZ-Bar_Skullcrusher",
+    "nombre": "Press francés",
+    "grupo": "brazo",
+    "descripcion": "Tumbado, bajar la barra hacia la frente doblando solo los codos",
+    "material": "barra Z",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate en un banco plano con la barra Z sujeta sobre el pecho y los brazos estirados.",
+      "Coge aire y baja la barra hacia la frente doblando solo los codos.",
+      "Mantén los brazos quietos, con los codos apuntando al techo.",
+      "Suelta el aire y estira los codos para volver arriba."
+    ]
+  },
+  {
+    "id": "Barbell_Curl",
+    "nombre": "Curl con barra",
+    "grupo": "brazo",
+    "descripcion": "Flexión de codos con barra, de pie",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie con la barra agarrada a la anchura de los hombros y las palmas hacia delante.",
+      "Pega los codos al cuerpo.",
+      "Suelta el aire y sube la barra doblando los codos hasta la altura de los hombros.",
+      "Aprieta un segundo y baja despacio sin balancear el cuerpo."
+    ]
+  },
+  {
+    "id": "Concentration_Curls",
+    "nombre": "Curl concentrado",
+    "grupo": "brazo",
+    "descripcion": "Curl sentado con el codo apoyado en el muslo",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en un banco con las piernas abiertas y una mancuerna en una mano.",
+      "Apoya la parte de atrás del brazo en la cara interna del muslo y deja el brazo estirado.",
+      "Sube la mancuerna hacia el hombro doblando solo el codo.",
+      "Aprieta el bíceps arriba, baja despacio y, al terminar, cambia de brazo."
+    ]
+  },
+  {
+    "id": "Preacher_Curl",
+    "nombre": "Curl en banco Scott",
+    "grupo": "brazo",
+    "descripcion": "Curl con los brazos apoyados en el atril del banco Scott",
+    "material": "barra",
+    "nivel": "principiante",
+    "pasos": [
+      "Siéntate en el banco Scott con la parte de atrás de los brazos apoyada en el atril.",
+      "Agarra la barra con las palmas hacia arriba y los brazos casi estirados.",
+      "Suelta el aire y sube la barra doblando los codos.",
+      "Baja despacio hasta casi estirar los brazos, sin bloquearlos."
+    ]
+  },
+  {
+    "id": "Bench_Dips",
+    "nombre": "Fondos en banco",
+    "grupo": "brazo",
+    "descripcion": "Bajar y subir el cuerpo con las manos apoyadas en un banco detrás",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Apoya las manos en el borde de un banco detrás de ti, a la anchura de los hombros.",
+      "Estira las piernas delante con los talones en el suelo (o en otro banco).",
+      "Coge aire y baja doblando los codos hasta que formen 90 grados, con la espalda cerca del banco.",
+      "Suelta el aire y empuja con los tríceps hasta estirar los brazos."
+    ]
+  },
+  {
+    "id": "Tricep_Dumbbell_Kickback",
+    "nombre": "Patada de tríceps",
+    "grupo": "brazo",
+    "descripcion": "Estirar el codo hacia atrás con el tronco inclinado",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Apoya una rodilla y una mano en un banco, con el tronco paralelo al suelo y una mancuerna en la otra mano.",
+      "Sube el brazo hasta que quede pegado al cuerpo y paralelo al suelo, con el codo doblado a 90 grados.",
+      "Suelta el aire y estira el codo hacia atrás moviendo solo el antebrazo.",
+      "Vuelve despacio y, al terminar, cambia de brazo."
+    ]
+  },
+  {
+    "id": "Standing_Dumbbell_Triceps_Extension",
+    "nombre": "Extensión de tríceps sobre la cabeza",
+    "grupo": "brazo",
+    "descripcion": "Bajar una mancuerna por detrás de la cabeza doblando los codos",
+    "material": "mancuernas",
+    "nivel": "principiante",
+    "pasos": [
+      "Ponte de pie y sujeta una mancuerna con las dos manos por encima de la cabeza, con los brazos estirados.",
+      "Mantén los codos cerca de la cabeza y apuntando al techo.",
+      "Coge aire y baja la mancuerna por detrás de la cabeza doblando solo los codos.",
+      "Suelta el aire y estira los brazos para volver arriba."
+    ]
+  },
+  {
+    "id": "Plank",
+    "nombre": "Plancha",
+    "grupo": "abdomen",
+    "descripcion": "Aguantar el cuerpo recto apoyado en antebrazos y puntas de los pies",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca abajo y apoya los antebrazos en el suelo, con los codos bajo los hombros.",
+      "Sube el cuerpo apoyándote en los antebrazos y en las puntas de los pies.",
+      "Mantén el cuerpo recto de la cabeza a los talones, con el abdomen y los glúteos apretados.",
+      "Aguanta la posición el tiempo marcado (por ejemplo, 30 segundos) respirando con normalidad."
+    ]
+  },
+  {
+    "id": "Crunches",
+    "nombre": "Encogimientos abdominales",
+    "grupo": "abdomen",
+    "descripcion": "Subir los hombros del suelo tumbado boca arriba",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca arriba con las rodillas dobladas y los pies en el suelo.",
+      "Pon las manos a los lados de la cabeza, sin tirar del cuello.",
+      "Suelta el aire y sube los hombros del suelo apretando el abdomen.",
+      "Aguanta un segundo y baja despacio sin apoyar del todo la cabeza."
+    ]
+  },
+  {
+    "id": "Reverse_Crunch",
+    "nombre": "Crunch inverso",
+    "grupo": "abdomen",
+    "descripcion": "Llevar las rodillas al pecho levantando la cadera del suelo",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca arriba con los brazos a los lados y las piernas dobladas en el aire.",
+      "Suelta el aire y lleva las rodillas hacia el pecho levantando un poco la cadera del suelo.",
+      "Aprieta el abdomen un segundo arriba.",
+      "Baja la cadera y las piernas despacio, sin tocar el suelo con los pies."
+    ]
+  },
+  {
+    "id": "Russian_Twist",
+    "nombre": "Giros rusos",
+    "grupo": "abdomen",
+    "descripcion": "Girar el tronco a un lado y a otro sentado con los pies en el aire",
+    "material": "peso corporal",
+    "nivel": "intermedio",
+    "pasos": [
+      "Siéntate en el suelo con las rodillas dobladas y el tronco inclinado hacia atrás.",
+      "Levanta los pies del suelo y junta las manos delante del pecho (o sujeta un peso).",
+      "Gira el tronco hacia un lado y luego hacia el otro, de forma controlada.",
+      "Cada giro a los dos lados cuenta como una repetición."
+    ]
+  },
+  {
+    "id": "Hanging_Leg_Raise",
+    "nombre": "Elevación de piernas colgado",
+    "grupo": "abdomen",
+    "descripcion": "Subir las piernas colgado de una barra",
+    "material": "peso corporal",
+    "nivel": "avanzado",
+    "pasos": [
+      "Cuélgate de una barra con las manos a la anchura de los hombros y las piernas estiradas.",
+      "Suelta el aire y sube las piernas hasta que queden paralelas al suelo (o lleva las rodillas al pecho si cuesta).",
+      "Aguanta un segundo arriba sin balancearte.",
+      "Baja las piernas despacio."
+    ]
+  },
+  {
+    "id": "Dead_Bug",
+    "nombre": "Bicho muerto",
+    "grupo": "abdomen",
+    "descripcion": "Estirar brazo y pierna contrarios tumbado boca arriba",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca arriba con los brazos hacia el techo y las rodillas dobladas a 90 grados en el aire.",
+      "Pega la zona lumbar al suelo apretando el abdomen.",
+      "Estira a la vez un brazo hacia atrás y la pierna contraria hacia delante, sin tocar el suelo.",
+      "Vuelve al centro y repite con el otro brazo y la otra pierna."
+    ]
+  },
+  {
+    "id": "Side_Bridge",
+    "nombre": "Plancha lateral",
+    "grupo": "abdomen",
+    "descripcion": "Aguantar el cuerpo de lado apoyado en un antebrazo",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate de lado con el antebrazo en el suelo, el codo bajo el hombro y las piernas estiradas.",
+      "Sube la cadera hasta que el cuerpo forme una línea recta.",
+      "Aguanta la posición el tiempo marcado sin dejar caer la cadera.",
+      "Cambia de lado y repite."
+    ]
+  },
+  {
+    "id": "Barbell_Ab_Rollout_-_On_Knees",
+    "nombre": "Rueda abdominal",
+    "grupo": "abdomen",
+    "descripcion": "Rodar una barra o rueda hacia delante de rodillas y volver",
+    "material": "barra",
+    "nivel": "avanzado",
+    "pasos": [
+      "Ponte de rodillas y sujeta la barra (con discos redondos) o la rueda abdominal delante de ti.",
+      "Rueda hacia delante despacio estirando el cuerpo, con el abdomen apretado y sin arquear la espalda.",
+      "Llega tan lejos como puedas controlar.",
+      "Vuelve a la posición inicial tirando con el abdomen."
+    ]
+  },
+  {
+    "id": "Cable_Crunch",
+    "nombre": "Crunch en polea",
+    "grupo": "abdomen",
+    "descripcion": "Encogimiento de rodillas tirando de la cuerda de la polea alta",
+    "material": "polea",
+    "nivel": "principiante",
+    "pasos": [
+      "Coloca la cuerda en la polea alta y ponte de rodillas delante, sujetándola junto a la cabeza.",
+      "Mantén la cadera quieta.",
+      "Suelta el aire y dobla el tronco llevando los codos hacia los muslos con el abdomen.",
+      "Aguanta un segundo y sube despacio."
+    ]
+  },
+  {
+    "id": "Air_Bike",
+    "nombre": "Bicicleta abdominal",
+    "grupo": "abdomen",
+    "descripcion": "Llevar codo a rodilla contraria pedaleando en el aire",
+    "material": "peso corporal",
+    "nivel": "principiante",
+    "pasos": [
+      "Túmbate boca arriba con las manos a los lados de la cabeza y las piernas en el aire.",
+      "Lleva una rodilla al pecho mientras estiras la otra pierna.",
+      "Gira el tronco para acercar el codo contrario a la rodilla doblada.",
+      "Cambia de lado con un movimiento de pedaleo, sin tirar del cuello."
+    ]
+  }
+]

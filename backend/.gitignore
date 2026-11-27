@@ -11,3 +11,8 @@ __pycache__/
 # Archivos de configuración de editores
 .vscode/
 .idea/
+# Copias de seguridad de la base de datos
+backups/
+*.dump
+*.sql
+.db.env

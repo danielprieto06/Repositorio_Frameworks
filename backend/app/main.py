@@ -1,8 +1,10 @@
 
 import time
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy.exc import IntegrityError
@@ -13,8 +15,12 @@ from app.routers import (
     exercises,
     workouts,
     foods,
+    food_images,
+    food_search,
     food_entries,
     progress,
+    stats,
+    routines,
 )
 
 
@@ -31,9 +37,17 @@ app.add_middleware(
 )
 
 
-# 2. GZip: comprime respuestas de más de 1000 bytes
+# 2. GZip: comprime respuestas de más de 1000 bytes, salvo las de /media.
+class GZipSinMedia(GZipMiddleware):
+    async def __call__(self, scope, receive, send):
+        if scope["type"] == "http" and scope["path"].startswith("/media"):
+            await self.app(scope, receive, send)
+            return
+        await super().__call__(scope, receive, send)
+
+
 app.add_middleware(
-    GZipMiddleware,
+    GZipSinMedia,
     minimum_size=1000,
 )
 
@@ -78,9 +92,17 @@ async def manejar_error_integridad(
 app.include_router(users.router)
 app.include_router(exercises.router)
 app.include_router(workouts.router)
+app.include_router(food_images.router)
 app.include_router(foods.router)
+app.include_router(food_search.router)
 app.include_router(food_entries.router)
 app.include_router(progress.router)
+app.include_router(stats.router)
+app.include_router(routines.router)
+
+CARPETA_MEDIA = Path(__file__).resolve().parent.parent / "media"
+CARPETA_MEDIA.mkdir(exist_ok=True)
+app.mount("/media", StaticFiles(directory=CARPETA_MEDIA), name="media")
 
 
 # 6. Ruta principal

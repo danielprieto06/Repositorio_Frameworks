@@ -1,14 +1,17 @@
+name: backend
+
 services:
   db:
     image: postgres:16
-    environment:
-      POSTGRES_USER: fitlife
-      POSTGRES_PASSWORD: fitlife123
-      POSTGRES_DB: fitlife
+    env_file:
+      - .db.env
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
 
 volumes:
   pgdata:
+    external: true
+    name: backend_pgdata

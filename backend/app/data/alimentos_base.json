@@ -1,0 +1,1008 @@
+[
+ {
+  "nombre": "Arroz blanco cocido",
+  "categoria": "cereales",
+  "kcal": 130,
+  "proteinas": 2.7,
+  "carbohidratos": 28,
+  "grasas": 0.3,
+  "fibra": 0.4,
+  "azucares": 0.1,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:A bowl of rice.jpg",
+   "autor": "Douglas Perkins",
+   "licencia": "CC0"
+  }
+ },
+ {
+  "nombre": "Arroz integral cocido",
+  "categoria": "cereales",
+  "kcal": 112,
+  "proteinas": 2.6,
+  "carbohidratos": 23.5,
+  "grasas": 0.9,
+  "fibra": 1.8,
+  "azucares": 0.4,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Par cooked brown rice - stonesoup cropped.jpg",
+   "autor": "jules / stonesoup",
+   "licencia": "CC BY 2.0"
+  }
+ },
+ {
+  "nombre": "Arroz basmati cocido",
+  "categoria": "cereales",
+  "kcal": 121,
+  "proteinas": 3.5,
+  "carbohidratos": 25.2,
+  "grasas": 0.4,
+  "fibra": 0.4,
+  "azucares": 0.1,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Basmati rice in pot.jpg",
+   "autor": "Anselm Schüler",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Pasta cocida",
+  "categoria": "cereales",
+  "kcal": 158,
+  "proteinas": 5.8,
+  "carbohidratos": 30.9,
+  "grasas": 0.9,
+  "fibra": 1.8,
+  "azucares": 0.6,
+  "imagen": "Spaghetti"
+ },
+ {
+  "nombre": "Pasta integral cocida",
+  "categoria": "cereales",
+  "kcal": 149,
+  "proteinas": 6,
+  "carbohidratos": 30,
+  "grasas": 1.7,
+  "fibra": 3.9,
+  "azucares": 0.8,
+  "imagen": "Farfalle"
+ },
+ {
+  "nombre": "Avena",
+  "categoria": "cereales",
+  "kcal": 389,
+  "proteinas": 16.9,
+  "carbohidratos": 66,
+  "grasas": 6.9,
+  "fibra": 10.6,
+  "azucares": 1,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Rolled oats 2.jpg",
+   "autor": "Yonygg",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Pan blanco",
+  "categoria": "cereales",
+  "kcal": 265,
+  "proteinas": 9,
+  "carbohidratos": 49,
+  "grasas": 3.2,
+  "fibra": 2.7,
+  "azucares": 5,
+  "imagen": "Bread"
+ },
+ {
+  "nombre": "Pan integral",
+  "categoria": "cereales",
+  "kcal": 252,
+  "proteinas": 12.4,
+  "carbohidratos": 42.7,
+  "grasas": 3.5,
+  "fibra": 6,
+  "azucares": 4.4,
+  "imagen": "Crusty Bread"
+ },
+ {
+  "nombre": "Patata cocida",
+  "categoria": "cereales",
+  "kcal": 87,
+  "proteinas": 1.9,
+  "carbohidratos": 20.1,
+  "grasas": 0.1,
+  "fibra": 1.8,
+  "azucares": 0.9,
+  "imagen": "Potatoes"
+ },
+ {
+  "nombre": "Boniato",
+  "categoria": "cereales",
+  "kcal": 86,
+  "proteinas": 1.6,
+  "carbohidratos": 20.1,
+  "grasas": 0.1,
+  "fibra": 3,
+  "azucares": 4.2,
+  "imagen": "Sweet Potatoes"
+ },
+ {
+  "nombre": "Quinoa cocida",
+  "categoria": "cereales",
+  "kcal": 120,
+  "proteinas": 4.4,
+  "carbohidratos": 21.3,
+  "grasas": 1.9,
+  "fibra": 2.8,
+  "azucares": 0.9,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Quinoa closeup.jpg",
+   "autor": "Pom²",
+   "licencia": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "nombre": "Cuscús cocido",
+  "categoria": "cereales",
+  "kcal": 112,
+  "proteinas": 3.8,
+  "carbohidratos": 23.2,
+  "grasas": 0.2,
+  "fibra": 1.4,
+  "azucares": 0.1,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Liat Portal for Foodie Disorder - Couscous (Prepared).jpg",
+   "autor": "HaJunkiyada",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Tortilla de trigo",
+  "categoria": "cereales",
+  "kcal": 310,
+  "proteinas": 8,
+  "carbohidratos": 52,
+  "grasas": 8,
+  "fibra": 3,
+  "azucares": 3,
+  "imagen": "Tortillas"
+ },
+ {
+  "nombre": "Pechuga de pollo",
+  "categoria": "proteinas",
+  "kcal": 165,
+  "proteinas": 31,
+  "carbohidratos": 0,
+  "grasas": 3.6,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Chicken Thighs"
+ },
+ {
+  "nombre": "Muslo de pollo",
+  "categoria": "proteinas",
+  "kcal": 209,
+  "proteinas": 26,
+  "carbohidratos": 0,
+  "grasas": 10.9,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Chicken"
+ },
+ {
+  "nombre": "Pavo picado",
+  "categoria": "proteinas",
+  "kcal": 150,
+  "proteinas": 21,
+  "carbohidratos": 0,
+  "grasas": 7,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Cacatfood4 (5717210230).jpg",
+   "autor": "pathwithpaws from Seattle, USA",
+   "licencia": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "nombre": "Ternera magra",
+  "categoria": "proteinas",
+  "kcal": 158,
+  "proteinas": 26,
+  "carbohidratos": 0,
+  "grasas": 6,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Beef Fillet"
+ },
+ {
+  "nombre": "Carne picada de ternera",
+  "categoria": "proteinas",
+  "kcal": 250,
+  "proteinas": 26,
+  "carbohidratos": 0,
+  "grasas": 15,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Minced Beef"
+ },
+ {
+  "nombre": "Lomo de cerdo",
+  "categoria": "proteinas",
+  "kcal": 143,
+  "proteinas": 26,
+  "carbohidratos": 0,
+  "grasas": 3.5,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Pork Chops"
+ },
+ {
+  "nombre": "Jamón serrano",
+  "categoria": "proteinas",
+  "kcal": 241,
+  "proteinas": 31,
+  "carbohidratos": 0,
+  "grasas": 13,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Jamón serrano (by Awersowy).jpg",
+   "autor": "Nostrix",
+   "licencia": "CC BY 3.0"
+  }
+ },
+ {
+  "nombre": "Salmón",
+  "categoria": "proteinas",
+  "kcal": 208,
+  "proteinas": 20.4,
+  "carbohidratos": 0,
+  "grasas": 13.4,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Salmon"
+ },
+ {
+  "nombre": "Atún al natural (lata)",
+  "categoria": "proteinas",
+  "kcal": 116,
+  "proteinas": 25.5,
+  "carbohidratos": 0,
+  "grasas": 0.8,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Tuna"
+ },
+ {
+  "nombre": "Merluza",
+  "categoria": "proteinas",
+  "kcal": 86,
+  "proteinas": 17.8,
+  "carbohidratos": 0,
+  "grasas": 1.3,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "White Fish Fillets"
+ },
+ {
+  "nombre": "Bacalao",
+  "categoria": "proteinas",
+  "kcal": 82,
+  "proteinas": 18,
+  "carbohidratos": 0,
+  "grasas": 0.7,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Cod"
+ },
+ {
+  "nombre": "Gambas",
+  "categoria": "proteinas",
+  "kcal": 99,
+  "proteinas": 24,
+  "carbohidratos": 0.2,
+  "grasas": 0.3,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Prawns"
+ },
+ {
+  "nombre": "Sardinas",
+  "categoria": "proteinas",
+  "kcal": 208,
+  "proteinas": 24.6,
+  "carbohidratos": 0,
+  "grasas": 11.5,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Sardines"
+ },
+ {
+  "nombre": "Huevo",
+  "categoria": "proteinas",
+  "kcal": 155,
+  "proteinas": 13,
+  "carbohidratos": 1.1,
+  "grasas": 11,
+  "fibra": 0,
+  "azucares": 1.1,
+  "imagen": "Eggs"
+ },
+ {
+  "nombre": "Clara de huevo",
+  "categoria": "proteinas",
+  "kcal": 52,
+  "proteinas": 10.9,
+  "carbohidratos": 0.7,
+  "grasas": 0.2,
+  "fibra": 0,
+  "azucares": 0.7,
+  "imagen": "Egg White"
+ },
+ {
+  "nombre": "Tofu",
+  "categoria": "proteinas",
+  "kcal": 76,
+  "proteinas": 8,
+  "carbohidratos": 1.9,
+  "grasas": 4.8,
+  "fibra": 0.3,
+  "azucares": 0.6,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Oil-soaked tofu cubes.jpg",
+   "autor": "Fumikas Sagisavas",
+   "licencia": "CC0"
+  }
+ },
+ {
+  "nombre": "Lentejas cocidas",
+  "categoria": "legumbres",
+  "kcal": 116,
+  "proteinas": 9,
+  "carbohidratos": 20.1,
+  "grasas": 0.4,
+  "fibra": 7.9,
+  "azucares": 1.8,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Liat Portal for Foodie Disorder - Cooked Lentils with Caramelized Onions.jpg",
+   "autor": "HaJunkiyada",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Garbanzos cocidos",
+  "categoria": "legumbres",
+  "kcal": 164,
+  "proteinas": 8.9,
+  "carbohidratos": 27.4,
+  "grasas": 2.6,
+  "fibra": 7.6,
+  "azucares": 4.8,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Ordinary chickpeas in a ceramic bowl.jpg",
+   "autor": "AlixSaz",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Alubias rojas cocidas",
+  "categoria": "legumbres",
+  "kcal": 127,
+  "proteinas": 8.7,
+  "carbohidratos": 22.8,
+  "grasas": 0.5,
+  "fibra": 6.4,
+  "azucares": 0.3,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Kidney beans 2.jpg",
+   "autor": "Tiia Monto",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Alubias blancas cocidas",
+  "categoria": "legumbres",
+  "kcal": 139,
+  "proteinas": 9.7,
+  "carbohidratos": 25.1,
+  "grasas": 0.4,
+  "fibra": 6.3,
+  "azucares": 0.3,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Pinto Beans Seeds.jpg",
+   "autor": "Sanjay Acharya",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Guisantes",
+  "categoria": "legumbres",
+  "kcal": 81,
+  "proteinas": 5.4,
+  "carbohidratos": 14.5,
+  "grasas": 0.4,
+  "fibra": 5.7,
+  "azucares": 5.7,
+  "imagen": "Peas"
+ },
+ {
+  "nombre": "Leche entera",
+  "categoria": "lacteos",
+  "kcal": 61,
+  "proteinas": 3.2,
+  "carbohidratos": 4.8,
+  "grasas": 3.3,
+  "fibra": 0,
+  "azucares": 5,
+  "imagen": "Milk"
+ },
+ {
+  "nombre": "Leche semidesnatada",
+  "categoria": "lacteos",
+  "kcal": 46,
+  "proteinas": 3.3,
+  "carbohidratos": 4.8,
+  "grasas": 1.6,
+  "fibra": 0,
+  "azucares": 4.8,
+  "imagen": "Semi-skimmed Milk"
+ },
+ {
+  "nombre": "Bebida de soja",
+  "categoria": "lacteos",
+  "kcal": 33,
+  "proteinas": 3.3,
+  "carbohidratos": 0.6,
+  "grasas": 1.8,
+  "fibra": 0.6,
+  "azucares": 0.3,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Alpro almond milk.jpg",
+   "autor": "Mx. Granger",
+   "licencia": "CC0"
+  }
+ },
+ {
+  "nombre": "Bebida de almendras",
+  "categoria": "lacteos",
+  "kcal": 15,
+  "proteinas": 0.6,
+  "carbohidratos": 0.3,
+  "grasas": 1.2,
+  "fibra": 0.2,
+  "azucares": 0,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Home-made almond milk, November 2012.jpg",
+   "autor": "Amazing Almonds",
+   "licencia": "CC BY 2.0"
+  }
+ },
+ {
+  "nombre": "Yogur natural",
+  "categoria": "lacteos",
+  "kcal": 61,
+  "proteinas": 3.5,
+  "carbohidratos": 4.7,
+  "grasas": 3.3,
+  "fibra": 0,
+  "azucares": 4.7,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Quark Germany.jpg",
+   "autor": "Alexschneider250",
+   "licencia": "CC0"
+  }
+ },
+ {
+  "nombre": "Yogur griego",
+  "categoria": "lacteos",
+  "kcal": 97,
+  "proteinas": 9,
+  "carbohidratos": 4,
+  "grasas": 5,
+  "fibra": 0,
+  "azucares": 4,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Turkish strained yogurt.jpg",
+   "autor": "Takeaway",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Queso fresco batido 0%",
+  "categoria": "lacteos",
+  "kcal": 46,
+  "proteinas": 8,
+  "carbohidratos": 3.5,
+  "grasas": 0.2,
+  "fibra": 0,
+  "azucares": 3.5,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Skimmed milk quark on spoon.jpg",
+   "autor": "SKopp",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Queso cottage",
+  "categoria": "lacteos",
+  "kcal": 98,
+  "proteinas": 11.1,
+  "carbohidratos": 3.4,
+  "grasas": 4.3,
+  "fibra": 0,
+  "azucares": 2.7,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Food Portions (Team Nutrition) (20210902-FNS-UNC-0015).jpg",
+   "autor": "USDAgov",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "nombre": "Queso curado",
+  "categoria": "lacteos",
+  "kcal": 390,
+  "proteinas": 26,
+  "carbohidratos": 1,
+  "grasas": 32,
+  "fibra": 0,
+  "azucares": 0.5,
+  "imagen": "Cheese"
+ },
+ {
+  "nombre": "Mozzarella",
+  "categoria": "lacteos",
+  "kcal": 280,
+  "proteinas": 22,
+  "carbohidratos": 2.2,
+  "grasas": 20,
+  "fibra": 0,
+  "azucares": 1,
+  "imagen": "Mozzarella Balls"
+ },
+ {
+  "nombre": "Plátano",
+  "categoria": "frutas",
+  "kcal": 89,
+  "proteinas": 1.1,
+  "carbohidratos": 23,
+  "grasas": 0.3,
+  "fibra": 2.6,
+  "azucares": 12.2,
+  "imagen": "Banana"
+ },
+ {
+  "nombre": "Manzana",
+  "categoria": "frutas",
+  "kcal": 52,
+  "proteinas": 0.3,
+  "carbohidratos": 13.8,
+  "grasas": 0.2,
+  "fibra": 2.4,
+  "azucares": 10.4,
+  "imagen": "Apples"
+ },
+ {
+  "nombre": "Naranja",
+  "categoria": "frutas",
+  "kcal": 47,
+  "proteinas": 0.9,
+  "carbohidratos": 11.8,
+  "grasas": 0.1,
+  "fibra": 2.4,
+  "azucares": 9.4,
+  "imagen": "Orange"
+ },
+ {
+  "nombre": "Fresas",
+  "categoria": "frutas",
+  "kcal": 32,
+  "proteinas": 0.7,
+  "carbohidratos": 7.7,
+  "grasas": 0.3,
+  "fibra": 2,
+  "azucares": 4.9,
+  "imagen": "Strawberries"
+ },
+ {
+  "nombre": "Arándanos",
+  "categoria": "frutas",
+  "kcal": 57,
+  "proteinas": 0.7,
+  "carbohidratos": 14.5,
+  "grasas": 0.3,
+  "fibra": 2.4,
+  "azucares": 10,
+  "imagen": "Blueberries"
+ },
+ {
+  "nombre": "Frambuesas",
+  "categoria": "frutas",
+  "kcal": 52,
+  "proteinas": 1.2,
+  "carbohidratos": 11.9,
+  "grasas": 0.7,
+  "fibra": 6.5,
+  "azucares": 4.4,
+  "imagen": "Raspberries"
+ },
+ {
+  "nombre": "Pera",
+  "categoria": "frutas",
+  "kcal": 57,
+  "proteinas": 0.4,
+  "carbohidratos": 15.2,
+  "grasas": 0.1,
+  "fibra": 3.1,
+  "azucares": 9.8,
+  "imagen": "Pears"
+ },
+ {
+  "nombre": "Melocotón",
+  "categoria": "frutas",
+  "kcal": 39,
+  "proteinas": 0.9,
+  "carbohidratos": 9.5,
+  "grasas": 0.3,
+  "fibra": 1.5,
+  "azucares": 8.4,
+  "imagen": "Peaches"
+ },
+ {
+  "nombre": "Limón",
+  "categoria": "frutas",
+  "kcal": 29,
+  "proteinas": 1.1,
+  "carbohidratos": 9.3,
+  "grasas": 0.3,
+  "fibra": 2.8,
+  "azucares": 2.5,
+  "imagen": "Lemon"
+ },
+ {
+  "nombre": "Dátiles",
+  "categoria": "frutas",
+  "kcal": 282,
+  "proteinas": 2.5,
+  "carbohidratos": 75,
+  "grasas": 0.4,
+  "fibra": 8,
+  "azucares": 63,
+  "imagen": "Medjool Dates"
+ },
+ {
+  "nombre": "Higos",
+  "categoria": "frutas",
+  "kcal": 74,
+  "proteinas": 0.8,
+  "carbohidratos": 19.2,
+  "grasas": 0.3,
+  "fibra": 2.9,
+  "azucares": 16.3,
+  "imagen": "Figs"
+ },
+ {
+  "nombre": "Brócoli",
+  "categoria": "verduras",
+  "kcal": 34,
+  "proteinas": 2.8,
+  "carbohidratos": 6.6,
+  "grasas": 0.4,
+  "fibra": 2.6,
+  "azucares": 1.7,
+  "imagen": "Broccoli"
+ },
+ {
+  "nombre": "Tomate",
+  "categoria": "verduras",
+  "kcal": 18,
+  "proteinas": 0.9,
+  "carbohidratos": 3.9,
+  "grasas": 0.2,
+  "fibra": 1.2,
+  "azucares": 2.6,
+  "imagen": "Tomatoes"
+ },
+ {
+  "nombre": "Lechuga",
+  "categoria": "verduras",
+  "kcal": 15,
+  "proteinas": 1.4,
+  "carbohidratos": 2.9,
+  "grasas": 0.2,
+  "fibra": 1.3,
+  "azucares": 0.8,
+  "imagen": "Lettuce"
+ },
+ {
+  "nombre": "Espinacas",
+  "categoria": "verduras",
+  "kcal": 23,
+  "proteinas": 2.9,
+  "carbohidratos": 3.6,
+  "grasas": 0.4,
+  "fibra": 2.2,
+  "azucares": 0.4,
+  "imagen": "Spinach"
+ },
+ {
+  "nombre": "Zanahoria",
+  "categoria": "verduras",
+  "kcal": 41,
+  "proteinas": 0.9,
+  "carbohidratos": 9.6,
+  "grasas": 0.2,
+  "fibra": 2.8,
+  "azucares": 4.7,
+  "imagen": "Carrots"
+ },
+ {
+  "nombre": "Pepino",
+  "categoria": "verduras",
+  "kcal": 15,
+  "proteinas": 0.7,
+  "carbohidratos": 3.6,
+  "grasas": 0.1,
+  "fibra": 0.5,
+  "azucares": 1.7,
+  "imagen": "Cucumber"
+ },
+ {
+  "nombre": "Calabacín",
+  "categoria": "verduras",
+  "kcal": 17,
+  "proteinas": 1.2,
+  "carbohidratos": 3.1,
+  "grasas": 0.3,
+  "fibra": 1,
+  "azucares": 2.5,
+  "imagen": "Zucchini"
+ },
+ {
+  "nombre": "Pimiento rojo",
+  "categoria": "verduras",
+  "kcal": 31,
+  "proteinas": 1,
+  "carbohidratos": 6,
+  "grasas": 0.3,
+  "fibra": 2.1,
+  "azucares": 4.2,
+  "imagen": "Red Pepper"
+ },
+ {
+  "nombre": "Cebolla",
+  "categoria": "verduras",
+  "kcal": 40,
+  "proteinas": 1.1,
+  "carbohidratos": 9.3,
+  "grasas": 0.1,
+  "fibra": 1.7,
+  "azucares": 4.2,
+  "imagen": "Onion"
+ },
+ {
+  "nombre": "Champiñones",
+  "categoria": "verduras",
+  "kcal": 22,
+  "proteinas": 3.1,
+  "carbohidratos": 3.3,
+  "grasas": 0.3,
+  "fibra": 1,
+  "azucares": 2,
+  "imagen": "Mushrooms"
+ },
+ {
+  "nombre": "Judías verdes",
+  "categoria": "verduras",
+  "kcal": 31,
+  "proteinas": 1.8,
+  "carbohidratos": 7,
+  "grasas": 0.2,
+  "fibra": 2.7,
+  "azucares": 3.3,
+  "imagen": "Green Beans"
+ },
+ {
+  "nombre": "Berenjena",
+  "categoria": "verduras",
+  "kcal": 25,
+  "proteinas": 1,
+  "carbohidratos": 5.9,
+  "grasas": 0.2,
+  "fibra": 3,
+  "azucares": 3.5,
+  "imagen": "Aubergine"
+ },
+ {
+  "nombre": "Coliflor",
+  "categoria": "verduras",
+  "kcal": 25,
+  "proteinas": 1.9,
+  "carbohidratos": 5,
+  "grasas": 0.3,
+  "fibra": 2,
+  "azucares": 1.9,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Cauliflower white.jpg",
+   "autor": "Dharshini Vinayagam",
+   "licencia": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "nombre": "Calabaza",
+  "categoria": "verduras",
+  "kcal": 26,
+  "proteinas": 1,
+  "carbohidratos": 6.5,
+  "grasas": 0.1,
+  "fibra": 0.5,
+  "azucares": 2.8,
+  "imagen": "Pumpkin"
+ },
+ {
+  "nombre": "Aceite de oliva",
+  "categoria": "grasas",
+  "kcal": 884,
+  "proteinas": 0,
+  "carbohidratos": 0,
+  "grasas": 100,
+  "fibra": 0,
+  "azucares": 0,
+  "imagen": "Olive Oil"
+ },
+ {
+  "nombre": "Aguacate",
+  "categoria": "grasas",
+  "kcal": 160,
+  "proteinas": 2,
+  "carbohidratos": 8.5,
+  "grasas": 14.7,
+  "fibra": 6.7,
+  "azucares": 0.7,
+  "imagen": "Avocado"
+ },
+ {
+  "nombre": "Almendras",
+  "categoria": "grasas",
+  "kcal": 579,
+  "proteinas": 21.2,
+  "carbohidratos": 21.6,
+  "grasas": 49.9,
+  "fibra": 12.5,
+  "azucares": 4.4,
+  "imagen": "Almonds"
+ },
+ {
+  "nombre": "Nueces",
+  "categoria": "grasas",
+  "kcal": 654,
+  "proteinas": 15.2,
+  "carbohidratos": 13.7,
+  "grasas": 65.2,
+  "fibra": 6.7,
+  "azucares": 2.6,
+  "imagen": "Walnuts"
+ },
+ {
+  "nombre": "Anacardos",
+  "categoria": "grasas",
+  "kcal": 553,
+  "proteinas": 18.2,
+  "carbohidratos": 30.2,
+  "grasas": 43.9,
+  "fibra": 3.3,
+  "azucares": 5.9,
+  "imagen": "Cashew Nuts"
+ },
+ {
+  "nombre": "Cacahuetes",
+  "categoria": "grasas",
+  "kcal": 567,
+  "proteinas": 25.8,
+  "carbohidratos": 16.1,
+  "grasas": 49.2,
+  "fibra": 8.5,
+  "azucares": 4.7,
+  "imagen": "Peanuts"
+ },
+ {
+  "nombre": "Crema de cacahuete",
+  "categoria": "grasas",
+  "kcal": 588,
+  "proteinas": 25,
+  "carbohidratos": 20,
+  "grasas": 50,
+  "fibra": 6,
+  "azucares": 9,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Peanut butter glass 3.jpg",
+   "autor": "Shisma",
+   "licencia": "CC BY 4.0"
+  }
+ },
+ {
+  "nombre": "Mantequilla",
+  "categoria": "grasas",
+  "kcal": 717,
+  "proteinas": 0.9,
+  "carbohidratos": 0.1,
+  "grasas": 81,
+  "fibra": 0,
+  "azucares": 0.1,
+  "imagen": "Melted Butter"
+ },
+ {
+  "nombre": "Miel",
+  "categoria": "otros",
+  "kcal": 304,
+  "proteinas": 0.3,
+  "carbohidratos": 82.4,
+  "grasas": 0,
+  "fibra": 0.2,
+  "azucares": 82.1,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Runny hunny.jpg",
+   "autor": "Scott Bauer, USDA ARS",
+   "licencia": "Public domain"
+  }
+ },
+ {
+  "nombre": "Chocolate negro 70%",
+  "categoria": "otros",
+  "kcal": 598,
+  "proteinas": 7.8,
+  "carbohidratos": 45.9,
+  "grasas": 42.6,
+  "fibra": 10.9,
+  "azucares": 24,
+  "imagen": "Dark Chocolate Chips"
+ },
+ {
+  "nombre": "Patatas fritas",
+  "categoria": "otros",
+  "kcal": 312,
+  "proteinas": 3.4,
+  "carbohidratos": 41,
+  "grasas": 15,
+  "fibra": 3.8,
+  "azucares": 0.3,
+  "imagen": "Fries"
+ },
+ {
+  "nombre": "Hummus",
+  "categoria": "otros",
+  "kcal": 166,
+  "proteinas": 7.9,
+  "carbohidratos": 14.3,
+  "grasas": 9.6,
+  "fibra": 6,
+  "azucares": 0.3,
+  "imagen": null,
+  "commons": {
+   "archivo": "File:Hummus from The Nile.jpg",
+   "autor": "Paul Goyette",
+   "licencia": "CC BY-SA 2.0"
+  }
+ }
+]
